@@ -23,7 +23,7 @@ upstream        https://github.com/KristianOellegaard/django-health-check.git (p
 - `$ git push origin`
 
 ### Note:
-https://github.community/t/how-to-re-link-my-fork-to-its-grandparent-repo-instead-of-parent-fork/122760
-https://docs.github.com/en/get-started/getting-started-with-git/managing-remote-repositories
-https://devconnected.com/how-to-set-upstream-branch-on-git/
-https://stackoverflow.com/a/5749331
+- https://github.community/t/how-to-re-link-my-fork-to-its-grandparent-repo-instead-of-parent-fork/122760
+- https://docs.github.com/en/get-started/getting-started-with-git/managing-remote-repositories
+- https://devconnected.com/how-to-set-upstream-branch-on-git/
+- https://stackoverflow.com/a/5749331
